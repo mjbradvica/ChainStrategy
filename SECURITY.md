@@ -2,12 +2,12 @@
 
 ## Supported Versions
 
-The current versions are supported; ChainStrategy follows Microsoft's policy.
+The current versions are supported; ChainStrategy follows Microsoft's policy for dotnet support.
 
 | Version | Dotnet | Supported          |
 | ------- | ------ | ------------------ |
-| 1.x.x   | 8/9/10 | :white_check_mark: |
-| 0.9.0   | 8/9/10 | :x:                |
+| 1.11.x  | 10/11  | :white_check_mark: |
+| <1.11.x | 8/9/10 | :x:                |
 
 ## Reporting a Vulnerability
 
